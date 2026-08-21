@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📝 Todo List App - Seu Gerenciador de Tarefas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="todo-app">
+            <!-- Header -->
+            <div class="app-header">
+                <h1>📝 Minhas Tarefas</h1>
+                <p class="subtitle">Organize sua vida, uma tarefa por vez</p>
+            </div>
+
+            <!-- Filtros -->
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">Todas</button>
+                <button class="filter-btn" data-filter="active">Ativas</button>
+                <button class="filter-btn" data-filter="completed">Concluídas</button>
+            </div>
+
+            <!-- Input de nova tarefa -->
+            <div class="input-section">
+                <input 
+                    type="text" 
+                    id="todoInput" 
+                    class="todo-input" 
+                    placeholder="✍️ Digite uma nova tarefa..."
+                    autocomplete="off"
+                >
+                <button id="addBtn" class="add-btn">+ Adicionar</button>
+            </div>
+
+            <!-- Lista de tarefas -->
+            <div class="todos-container">
+                <ul id="todoList" class="todo-list"></ul>
+            </div>
+
+            <!-- Estatísticas -->
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="stat-label">Total:</span>
+                    <span id="totalCount" class="stat-value">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Ativas:</span>
+                    <span id="activeCount" class="stat-value">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Concluídas:</span>
+                    <span id="completedCount" class="stat-value">0</span>
+                </div>
+            </div>
+
+            <!-- Botões de ação -->
+            <div class="action-buttons">
+                <button id="clearBtn" class="btn btn-danger">🗑️ Limpar Concluídas</button>
+                <button id="clearAllBtn" class="btn btn-danger-outline">❌ Limpar Tudo</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
